@@ -1,0 +1,12 @@
+{
+  "name": "@codilock/codilock-utils",
+  "version": "0.1.0",
+  "description": "Codilock common util code",
+  "license": "ISC",
+  "author": "Cal Vert",
+  "type": "commonjs",
+  "main": "index.ts",
+  "scripts": {
+    "build": "tsc"
+  }
+}

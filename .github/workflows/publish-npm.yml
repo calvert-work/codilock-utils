@@ -1,0 +1,28 @@
+name: Publish codilock-utils npm package
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  publish-npm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 'latest'
+          registry-url: https://npm.pkg.github.com
+          scope: '@calvert-work'
+
+      - run: npm run build
+
+      - run: cp package.json lib
+
+      - run: |
+          cd lib
+          npm publish
+        env:
+          NODE_AUTH_TOKEN: ${{secrets.BUILD_CODILOCK_UTILS_SECRET}}
