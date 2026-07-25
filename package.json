@@ -5,7 +5,8 @@
   "license": "ISC",
   "author": "Cal Vert",
   "type": "commonjs",
-  "main": "index.ts",
+  "main": "index.js",
+  "types": "index.d.ts",
   "scripts": {
     "build": "tsc"
   }
