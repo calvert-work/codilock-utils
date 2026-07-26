@@ -1,13 +1,36 @@
 {
   "name": "@calvert-work/codilock-utils",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Codilock common util code",
   "license": "ISC",
   "author": "Cal Vert",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.js",
   "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.js"
+    },
+    "./prototypes": {
+      "types": "./prototypes/index.d.ts",
+      "import": "./prototypes/index.js"
+    }
+  },
   "scripts": {
-    "build": "tsc"
+    "build": "tsc",
+    "test": "vitest",
+    "test-coverage": "vitest --coverage",
+    "lint": "eslint . --ext .ts",
+    "lint-fix": "eslint . --ext .ts --fix"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@eslint/json": "^2.0.1",
+    "@eslint/markdown": "^8.0.3",
+    "eslint": "^10.8.0",
+    "globals": "^17.7.0",
+    "typescript-eslint": "^8.65.0",
+    "vitest": "^4.1.10"
   }
 }
