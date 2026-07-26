@@ -17,6 +17,8 @@ jobs:
           registry-url: https://npm.pkg.github.com
           scope: '@calvert-work'
 
+      - run: npm install
+
       - run: npm run build
 
       - run: cp package.json lib
