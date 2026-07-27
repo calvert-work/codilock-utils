@@ -5,12 +5,10 @@
   "license": "ISC",
   "author": "Cal Vert",
   "type": "module",
-  "main": "index.js",
-  "types": "index.d.ts",
   "exports": {
-    ".": {
-      "types": "./index.d.ts",
-      "import": "./index.js"
+    "./utils": {
+      "types": "./utils/index.d.ts",
+      "import": "./utils/index.js"
     },
     "./prototypes": {
       "types": "./prototypes/index.d.ts",
