@@ -1,3 +1,5 @@
+import { capitalize } from "../../utils/string/capitalize";
+
 declare global {
   interface String {
     capitalize(): string;
@@ -5,7 +7,7 @@ declare global {
 }
 
 String.prototype.capitalize = function (): string {
-  return this.charAt(0).toUpperCase() + this.slice(1);
+  return capitalize(this.toString());
 };
 
-export {};
+export { };

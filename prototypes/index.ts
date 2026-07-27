@@ -1,2 +1,10 @@
-import './capitalize';
-import './matchLength';
+import './string/capitalize';
+import './string/isMatchLength';
+import './string/isNumberOnly';
+import './email/isValidEmail';
+import './password/isValidPassword';
+import './string/isLongerThan';
+import './string/isShorterThan';
+import './string/isLongerThanOrEqual';
+import './string/isShorterThanOrEqual';
+import './string/isBetweenLength';

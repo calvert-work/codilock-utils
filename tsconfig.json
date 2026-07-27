@@ -12,7 +12,6 @@
     "skipLibCheck": true,
   },
   "exclude": [
-    "vitest.config.ts",
-    "__tests__"
+    "vitest.config.ts"
   ]
 }

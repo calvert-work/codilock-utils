@@ -1,6 +1,6 @@
 {
   "name": "@calvert-work/codilock-utils",
-  "version": "0.1.3",
+  "version": "0.1.4",
   "description": "Codilock common util code",
   "license": "ISC",
   "author": "Cal Vert",
@@ -16,7 +16,7 @@
     }
   },
   "scripts": {
-    "build": "tsc",
+    "build": "tsc -p tsconfig.build.json",
     "test": "vitest",
     "test-coverage": "vitest --coverage",
     "lint": "eslint . --ext .ts",
@@ -26,6 +26,7 @@
     "@eslint/js": "^10.0.1",
     "@eslint/json": "^2.0.1",
     "@eslint/markdown": "^8.0.3",
+    "@vitest/coverage-istanbul": "^4.1.10",
     "eslint": "^10.8.0",
     "globals": "^17.7.0",
     "typescript-eslint": "^8.65.0",

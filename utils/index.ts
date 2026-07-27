@@ -1,1 +1,11 @@
-export { joinClasses } from './joinClasses';
+export { joinClasses } from './string/joinClasses';
+export { capitalize } from './string/capitalize';
+export { isNumberOnly } from './string/isNumberOnly';
+export { isMatchLength } from './string/isMatchLength';
+export { isValidEmail } from './email/isValidEmail';
+export { isValidPassword } from './password/isValidPassword';
+export { isLongerThan } from './string/isLongerThan';
+export { isShorterThan } from './string/isShorterThan';
+export { isLongerThanOrEqual } from './string/isLongerThanOrEqual';
+export { isShorterThanOrEqual } from './string/isShorterThanOrEqual';
+export { isBetweenLength } from './string/isBetweenLength';
